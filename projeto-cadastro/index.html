@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cadastro</title>
+</head>
+<body>
+    <div class="cadastro">
+        <h1>Crie sua conta</h1>
+        <form autocomplete="on">
+            <label for="inNome">Nome Completo</label>
+            <input type="text" name="nome" id="inNome" placeholder="Ex:.Maria da Silva" autocomplete="name" required>
+
+            <label for="inEmail">E-mail</label>
+            <input type="email" name="email" id="inEmail" placeholder="Ex:.maria@email.com" autocomplete="email" required>
+
+            <label for="inSenha">Senha</label>
+            <input type="password" name="senha" id="inSenha" placeholder="Crie uma Senha" autocomplete="new-password" required>
+
+            <label for="inConfirma">Confirmar Senha</label>
+            <input type="password" name="cosenha" id="inConfirma" placeholder="Repita sua Senha" autocomplete="new-password" required>
+
+            <input type="checkbox" name="check" id="inCheck" required>
+            <label for="inCheck">Aceito os <a href="https://termos-de-uso.com">termos de uso</a></label>
+
+            <input type="submit" value="Cadastrar">
+        </form>
+    </div>
+</body>
+</html>
