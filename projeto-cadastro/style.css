@@ -1,5 +1,9 @@
 @charset "UTF-8";
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     background-color: #0f172a;
     color: white;
@@ -11,10 +15,16 @@ div.cadastro h1 {
     text-align: center;
 }
 
+div.cadastro label {
+    display: inline-block;
+    margin: 10px 0 5px;
+}
+
 div.cadastro {
     margin: 10px auto;
     background-color: #1e293b;
-    max-width: 250px;
+    width: 100%;
+    max-width: 300px;
     padding: 10px;
     border-radius: 10px;
 }
@@ -22,16 +32,18 @@ div.cadastro {
 div.cadastro input {
     display: block;
     margin: 5px auto;
-    width: 225px;
+    width: 100%;
+    max-width: 270px;
     background-color: #0f172a;
     padding: 13px;
-    border: 1px solid #334155;
+    border: 2px solid #334155;
     border-radius: 10px;
     color: #e2e8f0;
 }
 
-div.cadastro input[type="text"]:focus {
-    border: 1px solid #3b82f6;
+div.cadastro input:focus {
+    border: 2px solid #1d4ed8;
+    outline: none;
 }
 
 
